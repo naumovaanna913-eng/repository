@@ -52,5 +52,58 @@
 <body>
 <div class="card">
 
-  <!-- Экран 1: картинка + текст -->
   <section class="screen active" id="s1">
+    <img class="cover" alt="" id="01a27e8c-426d-780a-ac4d-c60ce8164f62">
+    <h1>Я придумала кое-что особенное</h1>
+    <p class="sub">и очень хочу провести этот вечер с тобой. Один вопрос — дальше по кнопкам.</p>
+    <button class="btn-yes" onclick="show(2)">Дальше ➜</button>
+  </section>
+   <section class="screen" id="s2">
+     </section>
+
+  <section class="screen" id="s2">
+    <h1>Когда тебе удобно?</h1>
+    <p class="sub">Выбери день и время — я подстроюсь.</p>
+    <label>Дата <input type="date" id="date"></label>
+    <label>Время <input type="time" id="time"></label>
+    <button class="btn-yes" onclick="show(3)">Дальше ➜</button>
+  </section>
+  Дальше — закрыть экран 1 и сразу открыть экран 2 (дата и время). Вставьте ровно это после блока, который вы только что добавили:
+
+```html
+  </section>
+
+  <section class="screen" id="s2">
+    <h1>Когда тебе удобно?</h1>
+    <p class="sub">Выбери день и время — я подстроюсь.</p>
+    <label>Дата <input type="date" id="date"></label>
+    <label>Время <input type="time" id="time"></label>
+    <button class="btn-yes" onclick="show(3)">Дальше ➜</button>
+  </section>
+```
+Потом экран 3 (активность) — сразу за ним, без пропусков:
+
+```html
+  <section class="screen" id="s3">
+    <h1>Чем займёмся?</h1>
+    <p class="sub">Выбери один вариант — на твой вкус.</p>
+    <select id="activity">
+      <option value="прогулка">Прогулка</option>
+      <option value="кофе">Кофе</option>
+      <option value="кино">Кино</option>
+      <option value="ужин">Ужин</option>
+    </select>
+    <button class="btn-yes" onclick="show(4)">Дальше ➜</button>
+  </section>
+   <section class="screen" id="s4">
+    <h1>Итак…</h1>
+    <p class="final" id="finalText">Пойдём гулять в пятницу вечером?</p>
+    <button class="btn-yes" onclick="yes()">Да</button>
+    <button class="btn-no" id="noBtn" onclick="no()">Нет</button>
+    <p class="sub" id="noCount" style="margin-top:14px"></p>
+  </section>
+
+</div>
+<script> … </script>
+</body>
+</html>
