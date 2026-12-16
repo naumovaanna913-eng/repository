@@ -77,37 +77,38 @@
 
   <section class="screen" id="s5">
     <h1>А ты готов к Новому году?</h1>
-    <button class="btn-yes" onclick="yes()">Да</button>
-    <button class="btn-no" id="noBtn" onclick="no()">Нет</button>
+    <button class="btn-yes" onclick="showNext()">Да</button>
+    <button class="btn-no" id="noBtn" onclick="showNext()">Нет</button>
   </section>
 
   <section class="screen" id="s6">
     <h1>А у меня для тебя есть новогодний сюрприз!</h1>
     <p class="sub">Надеюсь, тебе понравится...</p>
-    <button class="btn-yes" onclick="yes()">Какой?</button>
-    <button class="btn-yes" onclick="yes()">Сюрприз??? Договаривались же без подарков</button>
+    <button class="btn-yes" onclick="showNext()">Какой?</button>
+    <button class="btn-yes" onclick="showNext()">Сюрприз??? Договаривались же без подарков</button>
   </section>
 
  <section class="screen" id="s7">
     <h1>Мы с тобой поедем отдохнуть в загородный домик!</h1>
-    <button class="btn-yes" onclick="yes()">Когда???</button>
+    <button class="btn-yes" onclick="showNext()">Когда???</button>
   </section>
 
  <section class="screen" id="s8">
     <h1>25 декабря к 19:00</h1>
     <p class="sub">Будь готов к 17:15, я за тобой заеду</p>
-    <button class="btn-yes" onclick="yes()">УРААААА</button>
-    <button class="btn-yes" onclick="yes()">Очень тебя люблю</button>
+    <button class="btn-yes" onclick="showNext()">УРААААА</button>
+    <button class="btn-yes" onclick="showNext()">Очень тебя люблю</button>
   </section>
 </div>
- <script>
-  function show(n) {
-    document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
-    const el = document.getElementById('s' + n);
-    if (el) el.classList.add('active');
+<script>
+  function showNext() {
+    const screens = Array.from(document.querySelectorAll('.screen'));
+    const idx = screens.findIndex(s => s.classList.contains('active'));
+    if (idx === -1) return;              
+    screens.forEach(s => s.classList.remove('active'));
+    const next = screens[idx + 1];       
+    if (next) next.classList.add('active');
   }
-  function yes() { show(7); }
-  function no()
 </script>
 </body>
 </html>
