@@ -93,13 +93,21 @@
     <button class="btn-yes" onclick="yes()">Когда???</button>
   </section>
 
- <section class="screen" id="s7">
+ <section class="screen" id="s8">
     <h1>25 декабря к 19:00</h1>
     <p class="sub">Будь готов к 17:15, я за тобой заеду</p>
     <button class="btn-yes" onclick="yes()">УРААААА</button>
     <button class="btn-yes" onclick="yes()">Очень тебя люблю</button>
   </section>
 </div>
-<script> … </script>
+ <script>
+  function show(n) {
+    document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
+    const el = document.getElementById('s' + n);
+    if (el) el.classList.add('active');
+  }
+  function yes() { show(7); }
+  function no()
+</script>
 </body>
 </html>
