@@ -16,7 +16,7 @@
   display: flex; 
   align-items: flex-start; /* прижимает окно к верху вместо центра */
   justify-content: center;
-  padding: 60px 20px 20px; /* 60px — отступ сверху, регулируйте под себя */
+  padding: 120px 20px 20px; /* 60px — отступ сверху, регулируйте под себя */
 }
   .card {
     max-width: 600px; width: 100%; background: #2a2640;
@@ -59,17 +59,20 @@
 <div class="card">
 
   <section class="screen active" id="s1">
+    <img class="cover" src="./4.png" alt="">
     <h1>Я тебя очень сильно люблю</h1>
     <p class="sub">и придумала что-то особенное</p>
     <button class="btn-yes" onclick="showNext()">Узнать, что именно ➜</button>
   </section>
 
   <section class="screen" id="s2">
+   <img class="cover" src="./5.jpeg" alt="">
     <h1>Ха-ха, не так-то просто</h1>
     <button class="btn-yes" onclick="showNext()">...➜</button>
   </section>
 
   <section class="screen" id="s3">
+   <img class="cover" src="./66.png" alt="">
     <h1>Есть предположения?</h1>
       <input type="text" id="text">
     <button class="btn-yes" onclick="showNext()">Проверить интуицию ➜</button>
@@ -88,15 +91,17 @@
  </section>
 
   <section class="screen" id="s6">
-    <h1>А у меня для тебя есть новогодний сюрприз!</h1>
-    <p class="sub">Надеюсь, тебе понравится...</p>
-    <button class="btn-yes" onclick="showNext()">Какой?</button>
-    <button class="btn-yes" onclick="showNext()">Сюрприз??? Договаривались же без подарков</button>
+   <img class="cover" src="./images%20(2)-no-bg-preview%20(carve.photos).png" alt="">
+   <h1>А у меня для тебя есть новогодний сюрприз!</h1>
+   <p class="sub">Надеюсь, тебе понравится...</p>
+   <button class="btn-yes" onclick="showNext()">Какой?)</button>
+   <button class="btn-no" id="noBtn">Сюрприз??? Договаривались же без подарков</button>
   </section>
 
  <section class="screen" id="s7">
-    <h1>Мы с тобой поедем отдохнуть в загородный домик!</h1>
-    <button class="btn-yes" onclick="showNext()">Когда???</button>
+   <img class="cover" src="./Screenshot.png" alt="">
+   <h1>Мы с тобой поедем отдохнуть в загородный домик!</h1>
+   <button class="btn-yes" onclick="showNext()">Когда???</button>
   </section>
 
  <section class="screen" id="s8">
@@ -104,6 +109,10 @@
     <p class="sub">Будь готов к 17:15, я за тобой заеду</p>
     <button class="btn-yes" onclick="showNext()">УРААААА</button>
     <button class="btn-yes" onclick="showNext()">Очень тебя люблю</button>
+  </section>
+
+ <section class="screen" id="s9">
+   <img class="cover" src="./4.png" alt="">
   </section>
 </div>
 <script>
