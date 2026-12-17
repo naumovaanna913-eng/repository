@@ -7,11 +7,14 @@
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body {
-    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
-    background: #1e1b2e; color: #f3eef7;
-    min-height: 100vh; display: flex; align-items: center; justify-content: center;
-    padding: 20px;
-  }
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: 
+    linear-gradient(rgba(30, 27, 46, 0.65), rgba(30, 27, 46, 0.65)),
+    url('./images%20(1).jpeg') center / cover no-repeat fixed;
+  color: #f3eef7;
+  min-height: 100vh; display: flex; align-items: center; justify-content: center;
+  padding: 20px;
+}
   .card {
     max-width: 420px; width: 100%; background: #2a2640;
     border-radius: 20px; padding: 28px 24px; text-align: center;
@@ -53,7 +56,6 @@
 <div class="card">
 
   <section class="screen active" id="s1">
-    <img class="cover" src="./images%20(1).jpeg" alt="">
     <h1>Я тебя очень сильно люблю</h1>
     <p class="sub">и придумала что-то особенное</p>
     <button class="btn-yes" onclick="showNext()">Узнать, что именно ➜</button>
