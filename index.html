@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Пойдём?</title>
+<title>Для любимого</title>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body {
@@ -16,7 +16,7 @@
   padding: 20px;
 }
   .card {
-    max-width: 420px; width: 100%; background: #2a2640;
+    max-width: 600px; width: 100%; background: #2a2640;
     border-radius: 20px; padding: 28px 24px; text-align: center;
     box-shadow: 0 20px 50px rgba(0,0,0,.4);
   }
@@ -77,12 +77,12 @@
      <button class="btn-yes" onclick="showNext()">Ну что там? ➜</button>
   </section>
 
-  <section class="screen" id="s5">
+ <section class="screen" id="s5">
    <img class="cover" src="./images.jpeg" alt="">
-    <h1>А ты готов к Новому году?</h1>
-    <button class="btn-yes" onclick="showNext()">Да</button>
-    <button class="btn-no" id="noBtn" onclick="showNext()">Нет</button>
-  </section>
+   <h1>А ты готов к Новому году?</h1>
+   <button class="btn-yes" onclick="showNext()">Да</button>
+   <button class="btn-no" id="noBtn">Нет</button>
+ </section>
 
   <section class="screen" id="s6">
     <h1>А у меня для тебя есть новогодний сюрприз!</h1>
@@ -111,6 +111,20 @@
     screens[idx].classList.remove('active');
     screens[idx + 1].classList.add('active');
   }
+
+  const noBtn = document.getElementById('noBtn');
+
+  function runAway(e) {
+    if (e) e.preventDefault();
+    const x = Math.floor(Math.random() * 180) - 90;
+    const y = Math.floor(Math.random() * 140) - 70;
+    noBtn.style.left = x + 'px';
+    noBtn.style.top = y + 'px';
+  }
+
+  noBtn.addEventListener('mouseover', runAway); 
+  noBtn.addEventListener('touchstart', runAway);
+  noBtn.addEventListener('click', runAway);
 </script>
 </body>
 </html>
