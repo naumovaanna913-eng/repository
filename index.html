@@ -16,7 +16,7 @@
   display: flex; 
   align-items: flex-start; /* прижимает окно к верху вместо центра */
   justify-content: center;
-  padding: 120px 20px 20px; /* 60px — отступ сверху, регулируйте под себя */
+  padding: 80px 20px 20px; /* 60px — отступ сверху, регулируйте под себя */
 }
   .card {
     max-width: 600px; width: 100%; background: #2a2640;
@@ -128,8 +128,8 @@
 
   function runAway(e) {
     if (e) e.preventDefault();
-    const x = Math.floor(Math.random() * 180) - 90;
-    const y = Math.floor(Math.random() * 140) - 70;
+    const x = Math.floor(Math.random() * 180) - 180;
+    const y = Math.floor(Math.random() * 140) - 140;
     noBtn.style.left = x + 'px';
     noBtn.style.top = y + 'px';
   }
