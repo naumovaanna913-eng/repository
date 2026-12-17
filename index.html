@@ -12,8 +12,11 @@
     linear-gradient(rgba(30, 27, 46, 0.65), rgba(30, 27, 46, 0.65)),
     url('./images%20(1).jpeg') center / cover no-repeat fixed;
   color: #f3eef7;
-  min-height: 100vh; display: flex; align-items: center; justify-content: center;
-  padding: 20px;
+  min-height: 100vh; 
+  display: flex; 
+  align-items: flex-start; /* прижимает окно к верху вместо центра */
+  justify-content: center;
+  padding: 60px 20px 20px; /* 60px — отступ сверху, регулируйте под себя */
 }
   .card {
     max-width: 600px; width: 100%; background: #2a2640;
